@@ -54,10 +54,10 @@
     "status": "Udlejet"
   },
   "77050189-cc64-40e1-b3b9-655c3cc16012": {
-    "status": "Reserveret"
+    "status": "Ledig"
   },
   "dab94bd7-211a-4ea3-a8d7-0eb079d3f07d": {
-    "status": "Ledig"
+    "status": "Reserveret"
   },
   "d5fc9fa5-3f59-4065-b32f-f326bc965d4a": {
     "status": "Reserveret"
@@ -66,7 +66,7 @@
     "status": "Reserveret"
   },
   "f5a780dd-7f18-42ad-8557-ed2dc01c062a": {
-    "status": "Reserveret"
+    "status": "Ledig"
   },
   "6c0ed0c5-006e-4cf5-986d-ba04e5b984ea": {
     "status": "Udlejet"
