@@ -105,7 +105,7 @@
     "status": "Reserveret"
   },
   "92ebfe0b-9d9c-4cf3-9917-94a120967e26": {
-    "status": "Ledig"
+    "status": "Reserveret"
   },
   "4b9aac9a-67ee-4250-9ade-de65364c7b42": {
     "status": "Reserveret"
@@ -193,5 +193,8 @@
   },
   "f21abfbb-c8f7-4757-bb5b-7c373574d7ba": {
     "status": "Reserveret"
+  },
+  "2dfd0b25-f9eb-4257-a90b-e88e4d57578a": {
+    "status": "Ledig"
   }
 }
